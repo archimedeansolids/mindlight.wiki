@@ -9,3 +9,4 @@ Welcome to the **Mindlight Wiki!**
 - ADF Files
   - [Mindlight ver. 1.70](https://www.esalen.org)
   - [Mindeye ver. 2.70](https://www.esalen.org)
+    - [Improvements-in-2.70](https://github.com/archimedeansolids/mindlight/wiki/Improvements-in-2.70) by Rick Longencker
