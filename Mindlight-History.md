@@ -2,4 +2,4 @@ Dan Egolf and I became friends around 1979. Both at GaTech, I invited him to dig
 
 Dan’s idea: Dan and I crash Esalen Institute. We got down to the Pacific Ocean through a cow pasture a few miles south. Cliffs always with large boulders on a narrow beach. The Sun amazingly set and on the other horizon, cliffs flowed straight into the Pacific. We must swim around to a more northern beach. So, we come upon a ladder made of steel pipe drilled into the cliff. Scary was that climb to the top, we are now at the hot springs pool with two naked couples! Someone told us no one has emerged from that ladder in years, the last occurrence was a ship wreck. We had a very fun shower and left with high regards for Esalen Institute!
 
-In San Francisco, Dan developed the C64 Mindlight, mostly having Mosaic modes, then in 1986, we bought our fist Amiga at the Winner’s Circle, Berkeley California.
+In San Francisco, Dan developed the C64 Mindlight, mostly having Mosaic modes, then in 1986, we each bought our fist Amiga at the Winner’s Circle, Berkeley California.
