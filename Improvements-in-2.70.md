@@ -1,2 +1,2 @@
-# Improvements in MindEye ver_2.70 from Mindlight ver 1.70
+# Improvements in MindEye 2.70 over Mindlight 1.70
 by Rick Longencker
