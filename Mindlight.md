@@ -1,6 +1,6 @@
 Welcome to the **Mindlight Wiki!**
 
-* Links
+# Links
 - [Mindlight History](https://github.com/archimedeansolids/mindlight/wiki/Mindlight-History)
-+ [Esalen Institute](https://www.esalen.org)
+  - [Esalen Institute](https://www.esalen.org)
 - ADF Files 
