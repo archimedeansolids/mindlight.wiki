@@ -6,7 +6,7 @@ Welcome to the **Mindlight Wiki!**
 - ADF Files
   - [Mindlight ver. 1.70](https://geod.com/mindlight/mindlight_v1.70.adf)
   - [Mindeye ver. 2.70](https://geod.com/mindlight/mindeye_v2.70.adf)
-    - [Improvements-in-2.70](https://github.com/archimedeansolids/mindlight/wiki/Improvements-in-2.70) by Rick Longencker
+    - [Improvements-in-2.70](https://github.com/archimedeansolids/mindlight/wiki/Improvements-in-2.70) by Rick Longenecker
 - Mindlight Lore
   - [Mindlight History](https://github.com/archimedeansolids/mindlight/wiki/Mindlight-History)
     - [Esalen Institute](https://www.esalen.org)
