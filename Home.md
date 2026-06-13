@@ -2,11 +2,15 @@ Welcome to the **Mindlight Wiki!**
 
 # Links
 - Videos
-  - [Amiga Love Mindlight 7 - Concert Music Visualizer](https://www.youtube.com/watch?v=9NbgimHvhrk&t=6s) by Eric Hill
+  - [Mindlight 7 - Concert Music Visualizer](https://www.youtube.com/watch?v=9NbgimHvhrk&t=6s) 2026 Amiga Love by Eric Hill
+  - [Floating Lemmings, Mind Melting Visuals](https://www.youtube.com/watch?v=JPbmBidavvY&t=11s)  2026 Amiga Bill
+  - [Mindlight7 / Mindeye Video Synthesizer for Amiga](https://www.youtube.com/watch?v=oHFDvksV_9M) 2026 DataDoor
+
+
 - ADF Files
   - [Mindlight ver. 1.70](https://geod.com/mindlight/mindlight_v1.70.adf)
   - [Mindeye ver. 2.70](https://geod.com/mindlight/mindeye_v2.70.adf)
     - [Improvements-in-2.70](https://github.com/archimedeansolids/mindlight/wiki/Improvements-in-2.70) by Rick Longenecker
-- Mindlight Lore
+- Mindlight Docs
+  - [Mindeye_2.7_Manual](https://geod.com/mindlight/Mindeye_2.7_Manual.pdf)
   - [Mindlight History](https://github.com/archimedeansolids/mindlight/wiki/Mindlight-History)
-    - [Esalen Institute](https://www.esalen.org)
