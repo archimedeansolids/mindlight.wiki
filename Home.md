@@ -14,3 +14,4 @@ Welcome to the **Mindlight Wiki!**
 - Mindlight Docs
   - [Mindeye_2.7_Manual](https://geod.com/mindlight/Mindeye_2.7_Manual.pdf)
   - [Mindlight History](https://github.com/archimedeansolids/mindlight/wiki/Mindlight-History)
+  - [Mark's Blog](https://archimedeansolids.github.io)
