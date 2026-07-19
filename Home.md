@@ -13,6 +13,8 @@ Welcome to the **Mindlight Wiki!**
     - [Improvements-in-2.70](https://github.com/archimedeansolids/mindlight/wiki/Improvements-in-2.70) by Rick Longenecker
 
 - Decompilation Project
+  - [Ghidra](https://github.com/lab313ru/ghidra_amiga_ldr)
+    - [ghidra_amiga_ldr](https://github.com/lab313ru/ghidra_amiga_ldr)
   - [Tetracorp](https://tetracorp.github.io/#:~:text=Guide%20on%20Amiga%20game,and%20library%20documentation.)
     - [Intro to Amiga reverse-engineering with Ghidra](https://tetracorp.github.io/guide/intro-amiga-ghidra.html)
   - [English Amiga Board](https://eab.abime.net/index.php)
