@@ -15,8 +15,9 @@ Welcome to the **Mindlight Wiki!**
 - Decompilation Project
   - [Tetracorp](https://tetracorp.github.io/#:~:text=Guide%20on%20Amiga%20game,and%20library%20documentation.)
     - [Intro to Amiga reverse-engineering with Ghidra](https://tetracorp.github.io/guide/intro-amiga-ghidra.html)
+  - [English Amiga Board](https://eab.abime.net/index.php)
+    - [Coders](https://eab.abime.net/forumdisplay.php?f=116)
 
-https://tetracorp.github.io/#:~:text=Guide%20on%20Amiga%20game,and%20library%20documentation.
 - Mindlight Docs
   - [Mindeye_2.7_Manual](https://geod.com/mindlight/Mindeye_2.7_Manual.pdf)
   - [Mindlight History](https://github.com/archimedeansolids/mindlight/wiki/Mindlight-History)
