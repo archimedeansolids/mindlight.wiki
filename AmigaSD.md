@@ -1,6 +1,6 @@
 =====================================================================================
 
-Maybe using Ghidra on Linux, so made a Fedora 44 Workstation, running dd v 9.10. Ordered some 32GB SD cards and SD Card Reader, USB A 3.0 to Micro Memory Card Reader. I would like to use this system to format  SD cards for the A6000 / Amiga with dd
+Maybe using Ghidra on Linux, so made a Fedora 44 Workstation, running dd v 9.10. Ordered some 32GB SD cards and SD Card Reader, USB A 3.0 to Micro Memory Card Reader. I would like to use this system to format  SD cards for the A6000 / Amiga with bash
 
 =====================================================================================
 
