@@ -12,6 +12,9 @@ Welcome to the **Mindlight Wiki!**
   - [Mindeye ver. 2.70](https://geod.com/mindlight/mindeye_v2.70.adf)
     - [Improvements-in-2.70](https://github.com/archimedeansolids/mindlight/wiki/Improvements-in-2.70) by Rick Longenecker
 
+- Using SD cards
+ - [Making Amiga SD Cards](https://github.com/archimedeansolids/mindlight/wiki/AmigaSD)
+
 - Mindlight Docs
   - [Mindeye_2.7_Manual](https://geod.com/mindlight/Mindeye_2.7_Manual.pdf)
   - [Mindlight History](https://github.com/archimedeansolids/mindlight/wiki/Mindlight-History)
