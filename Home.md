@@ -12,6 +12,11 @@ Welcome to the **Mindlight Wiki!**
   - [Mindeye ver. 2.70](https://geod.com/mindlight/mindeye_v2.70.adf)
     - [Improvements-in-2.70](https://github.com/archimedeansolids/mindlight/wiki/Improvements-in-2.70) by Rick Longenecker
 
+- [Minimig-AGA_MiSTer](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer)
+  - [MiSTer-devel/Template_MiSTer](https://github.com/MiSTer-devel/Template_MiSTer/)
+  - [Misterfpga.org](https://misterfpga.org/)
+  - [MiSTer-devel/Minimig-AGA_MiSTer/blob/MiSTer/Minimig.sv](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer/blob/MiSTer/Minimig.sv)
+
 - Using SD cards
   - [Making Amiga SD Cards](https://github.com/archimedeansolids/mindlight/wiki/AmigaSD)
 
