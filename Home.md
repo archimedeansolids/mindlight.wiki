@@ -13,6 +13,7 @@ Welcome to the **Mindlight Wiki!**
     - [Improvements-in-2.70](https://github.com/archimedeansolids/mindlight/wiki/Improvements-in-2.70) by Rick Longenecker
 
 - [Minimig-AGA_MiSTer](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer)
+  - [Hardware_MiSTer/blob/master/releases/iobrd_9.2.pdf](https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/iobrd_9.2.pdf)
   - [MiSTer-devel/Template_MiSTer](https://github.com/MiSTer-devel/Template_MiSTer/)
   - [Misterfpga.org](https://misterfpga.org/)
   - [MiSTer-devel/Minimig-AGA_MiSTer/blob/MiSTer/Minimig.sv](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer/blob/MiSTer/Minimig.sv)
