@@ -18,7 +18,7 @@ Welcome to the **Mindlight Wiki!**
   - [MiSTer-devel/Template_MiSTer](https://github.com/MiSTer-devel/Template_MiSTer/)
   - [Misterfpga.org](https://misterfpga.org/)
   - [MiSTer-devel/Minimig-AGA_MiSTer/blob/MiSTer/Minimig.sv](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer/blob/MiSTer/Minimig.sv)
-  - [Intel De10-Nano Schematic](https://www.intel.com/content/www/us/en/developer/articles/technical/de10-nano-board-schematic.html)
+  - [Intel De10-Nano Schematic](https://www.intel.com/content/dam/develop/external/us/en/documents/de10-nano-schematic-711128.pdf)
 
 - Using SD cards
   - [Making Amiga SD Cards](https://github.com/archimedeansolids/mindlight/wiki/AmigaSD)
