@@ -15,6 +15,17 @@ Welcome to the **Mindlight Wiki!**
 - [Minimig-AGA_MiSTer](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer)
   - [Hardware_MiSTer/blob/master/releases/iobrd_9.2.pdf](https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/iobrd_9.2.pdf)
     - The Mindlight's way in is the User port (the USB3-A-shaped socket on the I/O board, set to "SNAC Joy 1") or the Arduino header pins directly.
+
+|Amiga pin | Signal | User port (USB3) pin|
+| -- | -- | -- |
+| 1 | V-pulse | 2 |
+| 2 | H-pulse | 3 |
+| 3 | VQ | 5 |
+| 4 | HQ | 7 |
+| 7 | 5V | 1 |
+| 8 | GND | 4 |
+
+
   - [MiSTer-devel/Template_MiSTer](https://github.com/MiSTer-devel/Template_MiSTer/)
   - [Misterfpga.org](https://misterfpga.org/)
   - [MiSTer-devel/Minimig-AGA_MiSTer/blob/MiSTer/Minimig.sv](https://github.com/MiSTer-devel/Minimig-AGA_MiSTer/blob/MiSTer/Minimig.sv)
