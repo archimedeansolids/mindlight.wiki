@@ -16,7 +16,8 @@ Welcome to the **Mindlight Wiki!**
   - [Hardware_MiSTer/blob/master/releases/iobrd_9.2.pdf](https://github.com/MiSTer-devel/Hardware_MiSTer/blob/master/releases/iobrd_9.2.pdf)
     - The Mindlight's way in is the User port (the USB3-A-shaped socket on the I/O board, set to "SNAC Joy 1") or the Arduino header pins directly.
   - User port (USB3) pin
-|Amiga pin | Signal | User port (USB3) pin|
+
+| Amiga pin | Signal | User port (USB3) pin|
 | -- | -- | -- |
 | 1 | V-pulse | 2 |
 | 2 | H-pulse | 3 |
